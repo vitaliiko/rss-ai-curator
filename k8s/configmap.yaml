@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: rss-ai-curator-config
+  labels:
+    app: rss-ai-curator
+
+data:
+  LOG_LEVEL: "INFO"
+  BATCH_SIZE: "10"
+  DEFAULT_TIMEZONE: "UTC"
+  OPENROUTER_BASE_URL: "https://openrouter.ai/api/v1"

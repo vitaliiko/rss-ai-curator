@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69.5", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rss-ai-curator"
+version = "0.1.0"
+description = "RSS AI curator"
+requires-python = ">=3.12"
+readme = "README.md"
+license = {text = "MIT"}
+
+dependencies = [
+  "feedparser==6.0.12",
+  "langchain>=0.2.11",
+  "langchain-openai>=0.1.14",
+  "psycopg[binary]>=3.1.19",
+  "requests>=2.32.3",
+  "sqlalchemy>=2.0.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
